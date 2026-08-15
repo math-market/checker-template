@@ -1,0 +1,14 @@
+{
+  "$comment": "Machine-readable form of TASK.md. Prefer this to parsing prose.",
+  "board": "_tpl",
+  "title": "TODO — the board title as posted",
+  "platform": "problem.market",
+  "taskId": "TODO — fill in after posting",
+  "taskUrl": "TODO — fill in after posting",
+  "criterionKind": "deterministic",
+  "criteriaCommit": "TODO — the commit the posted task pins",
+  "checker": "check.py",
+  "selfCheck": "./verify.sh",
+  "protectedPaths": [".github/", "examples/", "Dockerfile", "check.py", "verify.sh", "task.json"],
+  "submission": { "format": "json", "license": "Apache-2.0" }
+}

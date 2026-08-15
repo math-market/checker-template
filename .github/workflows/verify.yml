@@ -1,18 +1,10 @@
 name: verify
-on:
-  push: {branches: [main]}
-  pull_request:
+on: {push: {branches: [main]}, pull_request: {}}
 jobs:
-  checker-runs:
+  verify:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Build the sandbox image
-        run: docker build -t checker .
-      - name: Known-good example must pass
-        run: ./run-checker.sh examples/valid.json
-      - name: Known-bad example must fail
-        run: |
-          if ./run-checker.sh examples/invalid.json; then
-            echo "checker accepted a known-bad submission"; exit 1
-          fi
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: ./verify.sh
