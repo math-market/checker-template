@@ -1,0 +1,5 @@
+{
+ "$comment": "Every fixture and the exit code it must produce. Without this the harness guesses from filenames and says so \u2014 a guessed expectation that happens to match is not a test.",
+ "valid.json": 0,
+ "invalid.json": 2
+}
